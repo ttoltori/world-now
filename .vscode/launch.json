@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "World Now: dev server",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "npm.cmd run dev",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "World Now: unit tests",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "npm.cmd run test:unit",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "World Now: production build",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "npm.cmd run build",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
